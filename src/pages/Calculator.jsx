@@ -63,9 +63,6 @@ export default function Calculator() {
 
   return (
     <div className="min-h-screen bg-background font-inter flex justify-center relative overflow-hidden">
-      <div className="absolute top-0 left-0 right-0 flex justify-center pointer-events-none select-none z-0" style={{ top: '6rem' }}>
-        <span className="text-[18vw] font-bold tracking-widest rotate-[-15deg]" style={{ color: 'rgba(255,0,0,0.2)' }}>BETA</span>
-      </div>
       <div className="w-full max-w-[390px] min-h-screen px-4 pt-14 pb-10 overflow-y-auto relative z-10">
         {/* Logo */}
         <div className="flex justify-center mb-5">
